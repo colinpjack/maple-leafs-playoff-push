@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:25:24.945224-05:00",
+  "generatedAt": "2026-11-29T17:50:18.682006-05:00",
   "season": "2026\u201327",
   "seasonId": 20262027,
   "mode": "live",
@@ -2182,11 +2182,11 @@
         "common": "Wild",
         "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
         "division": "Central",
-        "pointPct": 0.75
+        "pointPct": 0.724
       },
-      "leafsWinPct": 18.0,
-      "homeWinPct": 82.0,
-      "awayWinPct": 18.0,
+      "leafsWinPct": 18.9,
+      "homeWinPct": 81.1,
+      "awayWinPct": 18.9,
       "homeAbbr": "MIN",
       "awayAbbr": "TOR",
       "homeScore": null,
@@ -2361,11 +2361,11 @@
         "common": "Wild",
         "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
         "division": "Central",
-        "pointPct": 0.75
+        "pointPct": 0.724
       },
-      "leafsWinPct": 25.2,
-      "homeWinPct": 25.2,
-      "awayWinPct": 74.8,
+      "leafsWinPct": 26.9,
+      "homeWinPct": 26.9,
+      "awayWinPct": 73.1,
       "homeAbbr": "TOR",
       "awayAbbr": "MIN",
       "homeScore": 2,
@@ -2417,11 +2417,11 @@
         "common": "Blackhawks",
         "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
         "division": "Central",
-        "pointPct": 0.423
+        "pointPct": 0.444
       },
-      "leafsWinPct": 46.5,
-      "homeWinPct": 53.5,
-      "awayWinPct": 46.5,
+      "leafsWinPct": 44.7,
+      "homeWinPct": 55.3,
+      "awayWinPct": 44.7,
       "homeAbbr": "CHI",
       "awayAbbr": "TOR",
       "homeScore": 6,
