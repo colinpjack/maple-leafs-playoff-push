@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:10:41.360242-05:00",
+  "generatedAt": "2026-12-09T14:01:10.399396-05:00",
   "season": "2026\u201327",
   "seasonId": 20262027,
   "mode": "live",
@@ -11,7 +11,7 @@
     "status": "hunting",
     "kicker": "Eastern Conference chase",
     "headline": "Still in the hunt",
-    "blurb": "Toronto is 8 points back of the Eastern wild card, the easier of the two routes in. The model has them at 1% to make it."
+    "blurb": "Toronto is 8 points back of the Eastern wild card, the easier of the two routes in. The model has them at 0% to make it."
   },
   "meters": {
     "primary": {
@@ -32,7 +32,7 @@
     }
   },
   "playoffOdds": {
-    "percent": 1,
+    "percent": 0,
     "sims": 2500,
     "note": "Each remaining game is simulated from points percentage, shrunk toward .500, with a home-ice bump. About 23% of games go past regulation and give the loser a point. Not a betting line."
   },
@@ -78,7 +78,7 @@
   "kpis": [
     {
       "label": "Playoff odds",
-      "value": "1%",
+      "value": "0%",
       "hint": "2,500 season sims",
       "stat": "Odds"
     },
@@ -120,7 +120,7 @@
     },
     {
       "label": "Schedule",
-      "value": ".555",
+      "value": ".556",
       "hint": "Average opponent strength still on the board",
       "stat": "SOS"
     }
@@ -2322,11 +2322,11 @@
         "common": "Sharks",
         "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
         "division": "Pacific",
-        "pointPct": 0.439
+        "pointPct": 0.456
       },
-      "leafsWinPct": 45.6,
-      "homeWinPct": 54.4,
-      "awayWinPct": 45.6,
+      "leafsWinPct": 43.9,
+      "homeWinPct": 56.1,
+      "awayWinPct": 43.9,
       "homeAbbr": "SJS",
       "awayAbbr": "TOR",
       "homeScore": null,
@@ -2345,7 +2345,7 @@
     "division": 22,
     "conference": 36,
     "backToBacks": 7,
-    "sos": 0.555
+    "sos": 0.556
   },
   "recent": [
     {
@@ -3192,7 +3192,7 @@
   "ticker": [
     "TORONTO MAPLE LEAFS 11-15-5",
     "27 PTS \u00b7 .435",
-    "PLAYOFF ODDS 1%",
+    "PLAYOFF ODDS 0%",
     "EASIER PATH 8",
     "53 GAMES LEFT",
     "Still in the hunt",
